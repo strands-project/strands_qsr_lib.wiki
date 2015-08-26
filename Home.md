@@ -1,6 +1,6 @@
 Welcome to the `strands_qsr_lib` wiki!
 
-`strands_qsr_lib` (more commonly referred to as *QSRlib*) is a library that allows computation of Qualitative Spatial Relations (QSRs), as well as a rapid and dynamic framework for interested developers to write and integrate their own QSRs in the library.
+`strands_qsr_lib` (more commonly referred to as *QSRlib*) is a library that allows computation of [Qualitative Spatial Relations](#qsrs_survey) (QSRs), as well as a rapid and dynamic framework for interested developers to write and integrate their own QSRs in the library.
 
 Currently, the following QSRs are supported:
 <!---## QSRs supported--->
@@ -18,3 +18,5 @@ Currently, the following QSRs are supported:
 | rcc2 | ? | ? |
 | rcc3 | ? | ? |
 | rcc8 | ? | ? |
+
+<a name="qsrs)survey"></a>[1] J. Chen, A. G. Cohn, D. Liu, S. Wang, J. Ouyang and Q. Yu, "A survey of qualitative spatial representations", *The Knowledge Engineering Review*, vol.30, pp 106-136.
