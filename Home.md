@@ -10,7 +10,7 @@ Currently, the following QSRs are supported:
 |:---:|:---:|:---:|
 | argd | ? | ? | 
 | argprobd | ? | ? |
-| cardir | Cardinal Directions | Andrew, U. F. "Qualitative spatial reasoning about cardinal directions." Proc. of the 7th Austrian Conf. on Artificial Intelligence. Baltimore: Morgan Kaufmann. 1991. |
+| cardir | Cardinal Directions | [2](#andrew1991) |
 | mos | ? | ? |
 | qtcbcs | ? | ? |
 | qtcbs | ? | ? |
@@ -22,3 +22,5 @@ Currently, the following QSRs are supported:
 
 ### References
 <a name="qsrs_survey"></a>[1] J. Chen, A. G. Cohn, D. Liu, S. Wang, J. Ouyang and Q. Yu, "A survey of qualitative spatial representations", *The Knowledge Engineering Review*, vol.30, pp 106-136.
+
+<a name="andrew1991"></a>[2]Andrew, U. F. "Qualitative spatial reasoning about cardinal directions." Proc. of the 7th Austrian Conf. on Artificial Intelligence. Baltimore: Morgan Kaufmann. 1991.
