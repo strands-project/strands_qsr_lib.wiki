@@ -19,4 +19,4 @@ Currently, the following QSRs are supported:
 | rcc3 | ? | ? |
 | rcc8 | ? | ? |
 
-<a name="qsrs)survey"></a>[1] J. Chen, A. G. Cohn, D. Liu, S. Wang, J. Ouyang and Q. Yu, "A survey of qualitative spatial representations", *The Knowledge Engineering Review*, vol.30, pp 106-136.
+<a name="qsrs_survey"></a>[1] J. Chen, A. G. Cohn, D. Liu, S. Wang, J. Ouyang and Q. Yu, "A survey of qualitative spatial representations", *The Knowledge Engineering Review*, vol.30, pp 106-136.
