@@ -107,16 +107,16 @@ rosrun qsr_lib qsrlib_ros_server.py
 
 and the request is slightly different:
 ```python
-        try:
-            import rospy
-            from qsrlib_ros.qsrlib_ros_client import QSRlib_ROS_Client
-        except ImportError:
-            raise ImportError("ROS not found")
-        client_node = rospy.init_node("qsr_lib_ros_client_example")
-        cln = QSRlib_ROS_Client()
-        req = cln.make_ros_request_message(qsrlib_request_message)
-        res = cln.request_qsrs(req)
-        qsrlib_response_message = pickle.loads(res.data)
+    try:
+        import rospy
+        from qsrlib_ros.qsrlib_ros_client import QSRlib_ROS_Client
+    except ImportError:
+        raise ImportError("ROS not found")
+    client_node = rospy.init_node("qsr_lib_ros_client_example")
+    cln = QSRlib_ROS_Client()
+    req = cln.make_ros_request_message(qsrlib_request_message)
+    res = cln.request_qsrs(req)
+    qsrlib_response_message = pickle.loads(res.data)
 ```
 
 #### Parse the QSRlib response
