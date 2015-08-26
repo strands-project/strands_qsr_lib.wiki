@@ -100,6 +100,25 @@ With the first two being the necessary ones and the parsing step provided as an 
     qsrlib_response_message = qsrlib.request_qsrs(request_message=qsrlib_request_message)
 ```
 
+If you want to use ROS then you need to firstly run the QSRlib ROS server as follows:
+```bash
+rosrun qsr_lib qsrlib_ros_server.py
+```
+
+and the request is slightly different:
+```python
+        try:
+            import rospy
+            from qsrlib_ros.qsrlib_ros_client import QSRlib_ROS_Client
+        except ImportError:
+            raise ImportError("ROS not found")
+        client_node = rospy.init_node("qsr_lib_ros_client_example")
+        cln = QSRlib_ROS_Client()
+        req = cln.make_ros_request_message(qsrlib_request_message)
+        res = cln.request_qsrs(req)
+        qsrlib_response_message = pickle.loads(res.data)
+```
+
 #### Parse the QSRlib response
 ```python
 def pretty_print_world_qsr_trace(which_qsr, qsrlib_response_message):
