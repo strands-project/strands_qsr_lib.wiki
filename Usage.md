@@ -23,8 +23,12 @@ def pretty_print_world_qsr_trace(which_qsr, qsrlib_response_message):
 
 if __name__ == "__main__":
     # ****************************************************************************************************
+    # create a QSRlib object if there isn't one already
+    qsrlib = QSRlib()
+
+    # ****************************************************************************************************
     # parse command line arguments
-    options = ["rcc2", "rcc3", "rcc8", "coneDir", "qtcbs", "qtccs", "qtcbcs", "argd", "argprobd", "mos"]
+    options = sorted(qsrlib.get_qsrs_registry().keys())
     parser = argparse.ArgumentParser()
     parser.add_argument("qsr", help="choose qsr: %s" % options, type=str)
     args = parser.parse_args()
@@ -47,8 +51,6 @@ if __name__ == "__main__":
     world.add_object_state_series(o2)
 
     # ****************************************************************************************************
-    # create a QSRlib object if there isn't one already
-    qsrlib = QSRlib()
     # make a QSRlib request message
     qsrlib_request_message = QSRlib_Request_Message(which_qsr=which_qsr, input_data=world)
     # request your QSRs
@@ -69,12 +71,18 @@ e.g.
 ```
 
 ### Usage in more detail
-Basically the above code consists of the following three steps:
+Basically the above code consists of the following simple steps:
+* Create a `QSRlib` object
 * Convert your data in to QSRlib standard input format
 * Make a request to QSRlib
 * Parse the QSRlib response
 
-With the first two being the necessary ones and the parsing step provided as an example to give you insight on the QSRlib response data structure.
+With the first three being the necessary ones and the parsing step provided as an example to give you insight on the QSRlib response data structure.
+
+#### Create a `QSRlib` object
+```python
+qsrlib = QSRlib()
+```
 
 #### Convert your data in to QSRlib standard input format
 ```python
@@ -92,8 +100,6 @@ With the first two being the necessary ones and the parsing step provided as an 
 
 #### Make a request to QSRlib
 ```python
-    # create a QSRlib object if there isn't one already
-    qsrlib = QSRlib()
     # make a QSRlib request message
     qsrlib_request_message = QSRlib_Request_Message(which_qsr=which_qsr, input_data=world)
     # request your QSRs
