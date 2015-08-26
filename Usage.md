@@ -83,6 +83,7 @@ With the first three being the necessary ones and the parsing step provided as a
 ```python
 qsrlib = QSRlib()
 ```
+*Note:* This step can be omitted if you want to use QSRlib with ROS.
 
 #### Convert your data in to QSRlib standard input format
 ```python
