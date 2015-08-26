@@ -126,6 +126,7 @@ and the request is slightly different:
         import pickle
     client_node = rospy.init_node("qsr_lib_ros_client_example")
     cln = QSRlib_ROS_Client()
+    qsrlib_request_message = QSRlib_Request_Message(which_qsr=which_qsr, input_data=world)
     req = cln.make_ros_request_message(qsrlib_request_message)
     res = cln.request_qsrs(req)
     qsrlib_response_message = pickle.loads(res.data)
