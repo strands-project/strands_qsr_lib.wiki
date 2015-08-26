@@ -102,6 +102,7 @@ With the first two being the necessary ones and the parsing step provided as an 
 
 #### Parse the QSRlib response
 ```python
+def pretty_print_world_qsr_trace(which_qsr, qsrlib_response_message):
     print(which_qsr, "request was made at ", str(qsrlib_response_message.timestamp_request_made)
           + " and received at " + str(qsrlib_response_message.timestamp_request_received)
           + " and computed at " + str(qsrlib_response_message.timestamp_qsrs_computed))
