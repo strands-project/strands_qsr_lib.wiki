@@ -120,9 +120,9 @@ and the request is slightly different:
         from qsrlib_ros.qsrlib_ros_client import QSRlib_ROS_Client
     except ImportError:
         raise ImportError("ROS not found")
-   try:
+    try:
         import cPickle as pickle
-   except:
+    except:
         import pickle
     client_node = rospy.init_node("qsr_lib_ros_client_example")
     cln = QSRlib_ROS_Client()
