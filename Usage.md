@@ -100,6 +100,7 @@ With the first two being the necessary ones and the parsing step provided as an 
     qsrlib_response_message = qsrlib.request_qsrs(request_message=qsrlib_request_message)
 ```
 
+##### Make a request to QSRlib using ROS 
 If you want to use ROS then you need to firstly run the QSRlib ROS server as follows:
 ```bash
 rosrun qsr_lib qsrlib_ros_server.py
