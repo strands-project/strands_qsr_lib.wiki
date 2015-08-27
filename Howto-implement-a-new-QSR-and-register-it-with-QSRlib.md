@@ -52,9 +52,9 @@ In the constructor we need to define our QSR members. In this MWE the minimum pa
 ```
 The only method you need to implement that computes the QSR you are implementing.
 
-*IMPORTANT NOTE:* There are different types of parent classes that you can inherit from. You can see them in the `qsr_monadic_abstractclass.py` and `qsr_dyadic_abstractclass.py` files. If one of the "special case" classes like in this example the class `QSR_Dyadic_1t_Abstractclass` does not suit you then you can inherit from `QSR_Monadic_Abtractclass` or `QSR_Dyadic_Abstracclass`. In this case you will also have to provide your own `make_world_qsr_trace` (see the special cases for some example ideas) but you are not required to specify anymore the member `self._dtype` and also not required to implement a `_compute_qsr` method (unless you want to for better code practice in which we recommend that you use protected scope, i.e. name it as `__compute_qsr`.
+*IMPORTANT NOTE:* There are different types of parent classes that you can inherit from. You can see them in the `qsr_monadic_abstractclass.py` and `qsr_dyadic_abstractclass.py` files. If one of the "special case" classes like in this example the class `QSR_Dyadic_1t_Abstractclass` does not suit you then you can inherit from `QSR_Monadic_Abtractclass` or `QSR_Dyadic_Abstracclass`. In this case you will also have to provide your own `make_world_qsr_trace` (see the special cases for some example ideas) but you are not required to specify anymore the member `self._dtype` and also not required to implement a `_compute_qsr` method (unless you want to for better code practice in which we recommend that you use protected scope, i.e. name it as `__compute_qsr`).
 
-Lastly, if the monadic and dyadic family classes do not allow you to implement your QSR (e.g. you want a triadic QSR) then feel free to extend it in a similar manner or file an issue in github and we will try to implement the support infrastructure the quickest possible.
+Lastly, if none of the monadic and dyadic family classes do not allow you to implement your QSR (e.g. you want a triadic QSR) then feel free to extend it in a similar manner or file an issue in github and we will try to implement the support infrastructure the quickest possible.
 
 
 ## Howto: Register the new QSR with QSRlib
