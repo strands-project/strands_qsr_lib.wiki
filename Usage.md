@@ -1,5 +1,14 @@
-### MWE
-A minimally working example is as follows:
+### Minimal Working Example
+Compute QSRs with the MWE script `mwe.py` in `strands_qsr_lib/qsr_lib/scripts/`:
+```bash
+./mwe.py <qsr_name>
+```
+e.g.
+```bash
+./mwe.py rcc8
+```
+
+MWE source code:
 ```python
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
@@ -59,15 +68,6 @@ if __name__ == "__main__":
     # ****************************************************************************************************
     # print out your QSRs
     pretty_print_world_qsr_trace(which_qsr, qsrlib_response_message)
-```
-
-Call the above file from with the `strands_qsr_lib/qsr_lib/scripts` directory as follows:
-```bash
-./mwe.py <qsr_name>
-```
-e.g.
-```bash
-./mwe.py rcc8
 ```
 
 ### Usage in more detail
