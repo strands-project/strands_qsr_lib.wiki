@@ -1,1 +1,0 @@
-The documentation for QSRlib can be found [here](http://qsrlib.readthedocs.org).
